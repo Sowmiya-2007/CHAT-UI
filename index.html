@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mega Advanced Chat UI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h2>Messages</h2>
+
+    <div class="chat-item active">
+      <img src="https://i.pravatar.cc/100?img=5">
+      <div>
+        <h4>Sophia</h4>
+        <p>Hey, are you coming today? We need to talk...</p>
+      </div>
+      <span>2m</span>
+    </div>
+
+    <div class="chat-item">
+      <img src="https://i.pravatar.cc/100?img=12">
+      <div>
+        <h4>Alex</h4>
+        <p>The project files are uploaded, check once.</p>
+      </div>
+      <span>1h</span>
+    </div>
+
+    <div class="chat-item">
+      <img src="https://i.pravatar.cc/100?img=32">
+      <div>
+        <h4>Design Team</h4>
+        <p>UI looks amazing 🔥🔥🔥</p>
+      </div>
+      <span>Yesterday</span>
+    </div>
+  </aside>
+
+  <!-- CHAT AREA -->
+  <main class="chat-area">
+
+    <!-- HEADER -->
+    <header class="chat-header">
+      <img src="https://i.pravatar.cc/100?img=5">
+      <div>
+        <h3>Sophia Williams</h3>
+        <span>Online • typing...</span>
+      </div>
+    </header>
+
+    <!-- MESSAGES -->
+    <section class="messages" id="messages">
+
+      <div class="system">Today</div>
+
+      <div class="msg left">
+        <p>Hey! Did you finish the assignment?</p>
+        <span>10:10 AM</span>
+      </div>
+
+      <div class="msg right">
+        <p>Almost done 😅 Still revising some parts.</p>
+        <span>10:11 AM ✔✔</span>
+      </div>
+
+      <div class="msg left">
+        <p>No problem. Just make sure you upload before evening.</p>
+        <span>10:12 AM</span>
+      </div>
+
+      <div class="msg right">
+        <p>
+          Yeah sure. By the way, the UI design you shared yesterday was really clean.
+          The gradient and spacing were perfect 👌
+        </p>
+        <span>10:14 AM ✔✔</span>
+      </div>
+
+      <div class="msg left">
+        <p>
+          Thank you! 😊 I spent a lot of time improving the spacing, typography
+          and overall user experience.
+        </p>
+        <span>10:15 AM</span>
+      </div>
+
+    </section>
+
+    <!-- INPUT -->
+    <footer class="input-bar">
+      <input id="input" placeholder="Type a long message here...">
+      <button onclick="sendMessage()">Send</button>
+    </footer>
+
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
